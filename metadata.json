@@ -1,0 +1,6 @@
+{
+  "name": "ELOSH — Zig‘ir To‘y Oshi Yetkazib Berish",
+  "description": "21 yillik tajribaga ega usta oshpaz Elyor Iskandarov tayyorlagan haqiqiy ELOSH zig‘ir to‘y oshini issiq holda yetkazib berish xizmati.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
